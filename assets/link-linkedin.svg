@@ -1,17 +1,14 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="297" height="92" viewBox="0 0 297 92" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="297" height="76" viewBox="0 0 297 76" role="img" aria-labelledby="title desc">
   <title id="title">LinkedIn</title>
   <desc id="desc">LinkedIn: in/avika-srivastava-244278423</desc>
-  <defs></defs>
   
     
-      <path d="M 0.5 0.5 H 297 V 91.5 H 6 Q 0.5 91.5 0.5 86 Z" fill="#0C0C0E" stroke="#25252A"/>
-      <line x1="296.5" y1="16" x2="296.5" y2="76" stroke="#1F1F25"/>
-    <line x1="22" y1="0.5" x2="54" y2="0.5" stroke="#7FA3C9" stroke-width="1.5"/>
-    <g transform="translate(22.00 19.00) scale(0.17188)"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z" fill="#7FA3C9"/></g>
-    <text x="58" y="37" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="16.5" font-style="italic">LinkedIn</text>
-    <text x="275" y="37" fill="#7FA3C9" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13.5" text-anchor="end">↗</text>
-    <text x="22" y="61" fill="#ABA69D" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="0.2">in/avika-srivastava-244278423</text>
-    <text x="22" y="77" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.3">CONNECT</text>
+      <path d="M 0.5 0.5 H 297 V 75.5 H 4 Q 0.5 75.5 0.5 72 Z" fill="#0E0E0E" stroke="#262626"/>
+      <line x1="296.5" y1="16" x2="296.5" y2="60" stroke="#1F1F1F"/>
+    <g transform="translate(22.00 19.00) scale(0.13281)"><path d="M116 3H12a8.91 8.91 0 00-9 8.8v104.42a8.91 8.91 0 009 8.78h104a8.93 8.93 0 009-8.81V11.77A8.93 8.93 0 00116 3zM39.17 107H21.06V48.73h18.11zm-9-66.21a10.5 10.5 0 1110.49-10.5 10.5 10.5 0 01-10.54 10.48zM107 107H88.89V78.65c0-6.75-.12-15.44-9.41-15.44s-10.87 7.36-10.87 15V107H50.53V48.73h17.36v8h.24c2.42-4.58 8.32-9.41 17.13-9.41C103.6 47.28 107 59.35 107 75z" fill="#B4B4AE"/></g>
+    <text x="48" y="33" fill="#EAEAE6" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.5" font-weight="500">LinkedIn</text>
+    <text x="275" y="33" fill="#595954" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="12" text-anchor="end">↗</text>
+    <text x="22" y="55" fill="#7A7A74" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.2">in/avika-srivastava-244278423</text>
   
 </svg>
