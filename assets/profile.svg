@@ -4,42 +4,121 @@
   <desc id="desc">Computer Science undergraduate tracing the why behind the how, one concept and one line of code at a time.</desc>
   <defs>
     <radialGradient id="heroGlow" cx="76%" cy="14%" r="30%">
-      <stop offset="0%" stop-color="#D99364" stop-opacity="0.11"/>
-      <stop offset="55%" stop-color="#D99364" stop-opacity="0.02"/>
+      <stop offset="0%" stop-color="#D99364" stop-opacity="0.13"/>
+      <stop offset="55%" stop-color="#D99364" stop-opacity="0.028"/>
       <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
     </radialGradient>
     <radialGradient id="sageGlow" cx="16%" cy="84%" r="22%">
-      <stop offset="0%" stop-color="#86B892" stop-opacity="0.08"/>
+      <stop offset="0%" stop-color="#86B892" stop-opacity="0.095"/>
       <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
     </radialGradient>
     <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
       <circle cx="1" cy="1" r="0.8" fill="#232328"/>
     </pattern>
     <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#D99364" stop-opacity="0.9"/>
+      <stop offset="0%" stop-color="#D99364" stop-opacity="0.95"/>
       <stop offset="100%" stop-color="#D99364" stop-opacity="0"/>
     </linearGradient>
     <linearGradient id="cardSheen" x1="0%" y1="0%" x2="100%" y2="100%">
       <stop offset="0%" stop-color="#15151A"/>
       <stop offset="100%" stop-color="#0F0F12"/>
     </linearGradient>
+    <linearGradient id="edgeSweep" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D99364" stop-opacity="0"/>
+      <stop offset="50%" stop-color="#D99364" stop-opacity="0.7"/>
+      <stop offset="100%" stop-color="#D99364" stop-opacity="0"/>
+    </linearGradient>
+    <clipPath id="clipLang"><rect x="52" y="898" width="482" height="118" rx="3"/></clipPath>
+    <clipPath id="clipCore"><rect x="550" y="898" width="298" height="118" rx="3"/></clipPath>
+    <clipPath id="clipTool"><rect x="52" y="1032" width="298" height="118" rx="3"/></clipPath>
+    <clipPath id="clipData"><rect x="366" y="1032" width="482" height="118" rx="3"/></clipPath>
     <style>
       @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
-      @keyframes breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes slowSpinRev { from { transform: rotate(360deg); } to { transform: rotate(0deg); } }
+      @keyframes breathe { 0%, 100% { opacity: 0.4; } 50% { opacity: 1; } }
+      @keyframes glowBreathe { 0%, 100% { opacity: 0.72; } 50% { opacity: 1; } }
+      @keyframes blink { 0%, 49% { opacity: 1; } 50%, 100% { opacity: 0; } }
+      @keyframes drawRule {
+        0%, 100% { stroke-dashoffset: 0; opacity: 0.72; }
+        50% { stroke-dashoffset: -42; opacity: 1; }
+      }
+      @keyframes floatSoft { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-5px); } }
+      @keyframes floatTiny { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-2.5px); } }
       @keyframes flowDash { to { stroke-dashoffset: -16; } }
-      .orbit { transform-origin: 696px 178px; animation: slowSpin 72s linear infinite; }
-      .pulse { animation: breathe 4.2s ease-in-out infinite; }
-      .flow { stroke-dasharray: 4 4; animation: flowDash 2.2s linear infinite; }
-      .liveDot { animation: breathe 2.8s ease-in-out infinite; }
+      @keyframes flowBack { to { stroke-dashoffset: 16; } }
+      @keyframes ripple {
+        0% { r: 3px; opacity: 0.7; }
+        100% { r: 10px; opacity: 0; }
+      }
+      @keyframes sweepWide {
+        0% { transform: translateX(-160px); opacity: 0; }
+        15% { opacity: 1; }
+        50% { transform: translateX(520px); opacity: 0; }
+        100% { transform: translateX(520px); opacity: 0; }
+      }
+      @keyframes sweepNarrow {
+        0% { transform: translateX(-140px); opacity: 0; }
+        15% { opacity: 1; }
+        50% { transform: translateX(340px); opacity: 0; }
+        100% { transform: translateX(340px); opacity: 0; }
+      }
+      @keyframes packetMove {
+        0%   { transform: translate(66px, 48px); opacity: 0; }
+        8%   { opacity: 1; }
+        26%  { transform: translate(106px, 48px); opacity: 1; }
+        34%  { transform: translate(151px, 48px); opacity: 0.25; }
+        46%  { transform: translate(151px, 48px); opacity: 0.25; }
+        54%  { transform: translate(196px, 48px); opacity: 1; }
+        70%  { transform: translate(236px, 48px); opacity: 1; }
+        78%  { transform: translate(271px, 48px); opacity: 0; }
+        100% { transform: translate(271px, 48px); opacity: 0; }
+      }
+      @keyframes responsePacket {
+        0%, 62% { transform: translate(271px, 86px); opacity: 0; }
+        68%     { opacity: 0.9; }
+        92%     { transform: translate(33px, 86px); opacity: 0.9; }
+        100%    { transform: translate(33px, 86px); opacity: 0; }
+      }
+
+      .orbitCW { transform-origin: 696px 178px; animation: slowSpin 42s linear infinite; }
+      .orbitCCW { transform-origin: 696px 178px; animation: slowSpinRev 68s linear infinite; }
+      .orbitArc { transform-origin: 696px 178px; animation: slowSpin 90s linear infinite; }
+      .glowPulse { animation: glowBreathe 6.5s ease-in-out infinite; }
+      .pulse { animation: breathe 3.6s ease-in-out infinite; }
+      .pulseDelay1 { animation: breathe 3.6s ease-in-out 0.9s infinite; }
+      .pulseDelay2 { animation: breathe 3.6s ease-in-out 1.8s infinite; }
+      .cursorBlink { animation: blink 1.15s steps(1, end) infinite; }
+      .drawHeroLine { stroke-dasharray: 244 28; animation: drawRule 4.8s ease-in-out infinite; }
+      .floatQ { animation: floatSoft 5.5s ease-in-out infinite; }
+      .floatIcon1 { animation: floatTiny 4.2s ease-in-out infinite; }
+      .floatIcon2 { animation: floatTiny 4.2s ease-in-out 1.4s infinite; }
+      .floatIcon3 { animation: floatTiny 4.2s ease-in-out 2.8s infinite; }
+      .flow { stroke-dasharray: 4 4; animation: flowDash 1.4s linear infinite; }
+      .flowRev { stroke-dasharray: 3 4; animation: flowBack 1.8s linear infinite; }
+      .liveDot { animation: breathe 2.4s ease-in-out infinite; }
+      .liveRipple { animation: ripple 2.4s ease-out infinite; }
+      .packetFwd { animation: packetMove 3.8s linear infinite; }
+      .packetRev { animation: responsePacket 3.8s linear infinite; }
+      .sweep1 { animation: sweepWide 7.5s ease-in-out 0.4s infinite; }
+      .sweep2 { animation: sweepNarrow 7.5s ease-in-out 2.1s infinite; }
+      .sweep3 { animation: sweepNarrow 7.5s ease-in-out 3.8s infinite; }
+      .sweep4 { animation: sweepWide 7.5s ease-in-out 5.3s infinite; }
+
       @media (prefers-reduced-motion: reduce) {
-        .orbit, .pulse, .flow, .liveDot { animation: none; }
+        .orbitCW, .orbitCCW, .orbitArc, .glowPulse, .pulse, .pulseDelay1, .pulseDelay2,
+        .cursorBlink, .drawHeroLine, .floatQ, .floatIcon1, .floatIcon2, .floatIcon3,
+        .flow, .flowRev, .liveDot, .liveRipple, .packetFwd, .packetRev,
+        .sweep1, .sweep2, .sweep3, .sweep4 {
+          animation: none !important;
+        }
+        .liveRipple, .packetFwd, .packetRev, .sweep1, .sweep2, .sweep3, .sweep4 { opacity: 0; }
       }
     </style>
   </defs>
   
     <rect x="0.5" y="0.5" width="899" height="1371" rx="6" fill="#0C0C0E" stroke="#25252A"/>
-    <rect x="1" y="1" width="898" height="1370" rx="6" fill="url(#heroGlow)"/>
-    <rect x="1" y="1" width="898" height="1370" rx="6" fill="url(#sageGlow)"/>
+    <rect x="1" y="1" width="898" height="1370" rx="6" fill="url(#heroGlow)" class="glowPulse"/>
+    <rect x="1" y="1" width="898" height="1370" rx="6" fill="url(#sageGlow)" class="glowPulse"/>
 
     <path d="M18 22h8M22 18v8" stroke="#3E3C38" stroke-width="1" stroke-linecap="square"/>
     <path d="M874 22h8M878 18v8" stroke="#3E3C38" stroke-width="1" stroke-linecap="square"/>
@@ -52,21 +131,39 @@
     <line x1="52" y1="64" x2="848" y2="64" stroke="#1F1F25"/>
 
     
-    <g opacity="0.92">
+    <g opacity="0.94">
       <rect x="520" y="64" width="332" height="228" fill="url(#dotGrid)" opacity="0.5"/>
       <line x1="560" y1="178" x2="836" y2="178" stroke="#222227" stroke-width="1"/>
       <line x1="696" y1="76" x2="696" y2="282" stroke="#222227" stroke-width="1"/>
+
+      <!-- Outer quiet track -->
       <circle cx="696" cy="178" r="94" fill="none" stroke="#26262C" stroke-width="1"/>
       <circle cx="696" cy="178" r="64" fill="none" stroke="#232328" stroke-width="1" stroke-dasharray="2 6"/>
       <circle cx="696" cy="178" r="35" fill="none" stroke="#2E2D32" stroke-width="1"/>
-      <path d="M 629.5 111.5 A 94 94 0 0 1 790 178" fill="none" stroke="#D99364" stroke-width="1.4" stroke-opacity="0.72"/>
-      <ellipse cx="696" cy="178" rx="106" ry="37" transform="rotate(-24 696 178)" fill="none" stroke="#333238" stroke-width="1"/>
-      <g class="orbit">
-        <circle cx="760" cy="178" r="3" fill="#F2EFE9"/>
-        <circle cx="602" cy="178" r="2" fill="#D99364" opacity="0.85"/>
+
+      <!-- Gently turning terracotta arc -->
+      <g class="orbitArc">
+        <path d="M 629.5 111.5 A 94 94 0 0 1 790 178" fill="none" stroke="#D99364" stroke-width="1.5" stroke-opacity="0.78" stroke-linecap="round"/>
       </g>
+
+      <!-- Tilted ellipse -->
+      <ellipse cx="696" cy="178" rx="106" ry="37" transform="rotate(-24 696 178)" fill="none" stroke="#333238" stroke-width="1"/>
+
+      <!-- Inner counter-rotating orbital nodes -->
+      <g class="orbitCW">
+        <circle cx="760" cy="178" r="3.2" fill="#F2EFE9"/>
+        <circle cx="760" cy="178" r="6.5" fill="none" stroke="#F2EFE9" stroke-opacity="0.22" stroke-width="1"/>
+      </g>
+      <g class="orbitCCW">
+        <circle cx="602" cy="178" r="2.6" fill="#D99364" opacity="0.92"/>
+        <circle cx="696" cy="143" r="1.9" fill="#86B892" opacity="0.85"/>
+      </g>
+
+      <!-- Breathing focal node -->
       <circle cx="696" cy="178" r="5.5" fill="#121216" stroke="#D99364" stroke-width="1.5"/>
-      <circle cx="696" cy="178" r="1.8" fill="#D99364" class="pulse"/>
+      <circle cx="696" cy="178" r="2" fill="#D99364" class="pulse"/>
+
+      <!-- Quiet callout ticks -->
       <line x1="742" y1="132" x2="782" y2="92" stroke="#313036" stroke-width="1"/>
       <circle cx="782" cy="92" r="2.2" fill="#141418" stroke="#7E7A72" stroke-width="1"/>
       <text x="789" y="95" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.4">WHY</text>
@@ -76,10 +173,11 @@
   
 
     <text x="52" y="146" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="300" letter-spacing="0.4">Hey, I’m</text>
-    <text x="49" y="226" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="88" font-style="italic" font-weight="400" letter-spacing="-2.5">Avika<tspan fill="#D99364" font-style="normal">.</tspan></text>
-    <line x1="52" y1="250" x2="296" y2="250" stroke="url(#accentRule)" stroke-width="1.2"/>
+    <text x="49" y="226" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="88" font-style="italic" font-weight="400" letter-spacing="-2.5">Avika<tspan fill="#D99364" font-style="normal" class="pulse">.</tspan></text>
+    <line x1="52" y1="250" x2="296" y2="250" stroke="url(#accentRule)" stroke-width="1.3" class="drawHeroLine"/>
     <text x="52" y="277" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" letter-spacing="0.2">Tracing the why behind the how,</text>
     <text x="52" y="298" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="0.4">one concept and one line of code at a time.</text>
+    <rect x="362" y="287" width="6" height="13" fill="#D99364" class="cursorBlink"/>
   
     
     <line x1="52" y1="336" x2="848" y2="336" stroke="#1F1F25"/>
@@ -88,6 +186,7 @@
     <text x="52" y="435" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.4">UNDERGRADUATE</text>
 
     <line x1="228" y1="370" x2="228" y2="472" stroke="#1F1F25"/>
+    <line x1="228" y1="370" x2="228" y2="404" stroke="#D99364" stroke-width="1.4" class="pulse"/>
 
     <text x="268" y="390" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19.5" font-weight="400">Computer Science undergraduate exploring the world of</text>
     <text x="268" y="416" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19.5" font-weight="400">software engineering, <tspan font-style="italic" fill="#D99364">one concept and one line of code</tspan> at a time.</text>
@@ -97,14 +196,14 @@
     
     <line x1="52" y1="506" x2="848" y2="506" stroke="#1F1F25"/>
     <text x="52" y="550" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.2">ABOUT</text>
-    <text x="848" y="550" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.8" text-anchor="end">PERSPECTIVE &amp; CRAFT</text>
+    <text x="848" y="550" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.8" text-anchor="end">HOW I THINK</text>
 
     
     <g>
-      <g transform="translate(54 588)" fill="none" stroke="#D99364" stroke-width="1.4">
+      <g class="floatIcon1"><g transform="translate(54 588)" fill="none" stroke="#D99364" stroke-width="1.4">
         <rect x="0" y="0" width="16" height="5.5" rx="1"/>
         <rect x="0" y="8.5" width="16" height="5.5" rx="1" stroke="#ABA69D"/>
-      </g>
+      </g></g>
       <text x="90" y="598" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.1">Software &amp; Backend</text>
       <text x="90" y="618" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">Interested in software development</text>
       <text x="90" y="635" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">and backend engineering.</text>
@@ -112,11 +211,11 @@
     </g>
   
     <g>
-      <g transform="translate(54 666)" fill="none" stroke="#D99364" stroke-width="1.4">
+      <g class="floatIcon2"><g transform="translate(54 666)" fill="none" stroke="#D99364" stroke-width="1.4">
         <circle cx="4.5" cy="4.5" r="3.2"/>
         <rect x="9.5" y="8.5" width="6.5" height="6.5" rx="1" stroke="#ABA69D"/>
         <line x1="7" y1="6.8" x2="9.8" y2="9.5" stroke="#827E76"/>
-      </g>
+      </g></g>
       <text x="90" y="676" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.1">Logic &amp; Problem Solving</text>
       <text x="90" y="696" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">Enjoy solving problems and</text>
       <text x="90" y="713" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">understanding the logic behind them.</text>
@@ -124,11 +223,11 @@
     </g>
   
     <g>
-      <g transform="translate(54 744)" fill="none" stroke="#ABA69D" stroke-width="1.4">
+      <g class="floatIcon3"><g transform="translate(54 744)" fill="none" stroke="#ABA69D" stroke-width="1.4">
         <line x1="0" y1="13" x2="16" y2="13"/>
         <line x1="2.5" y1="8" x2="13.5" y2="8"/>
         <line x1="5" y1="3" x2="11" y2="3" stroke="#D99364"/>
-      </g>
+      </g></g>
       <text x="90" y="754" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.1">Building Foundations</text>
       <text x="90" y="774" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">Constantly learning, experimenting</text>
       <text x="90" y="791" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">and building my technical foundation.</text>
@@ -143,8 +242,8 @@
     <path d="M844 796h8M848 792v8" stroke="#4C4A45" stroke-width="1" stroke-linecap="square"/>
 
     <text x="556" y="614" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="2.2">BEYOND THE CODE</text>
-    <line x1="556" y1="626" x2="600" y2="626" stroke="#D99364" stroke-width="1"/>
-    <text x="818" y="638" fill="#1E1E24" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="68" font-style="italic" text-anchor="end">?</text>
+    <line x1="556" y1="626" x2="604" y2="626" stroke="#D99364" stroke-width="1.2"/>
+    <text x="818" y="638" fill="#282830" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="68" font-style="italic" text-anchor="end" class="floatQ">?</text>
 
     <text x="556" y="666" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">Curious by nature,</text>
     <text x="556" y="693" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">always experimenting, and</text>
@@ -152,8 +251,8 @@
     <text x="556" y="747" fill="#D99364" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">the why behind the how.</text>
 
     <line x1="556" y1="770" x2="820" y2="770" stroke="#1B1B20"/>
-    <text x="556" y="785" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.6">APPROACH</text>
-    <text x="820" y="785" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.4" text-anchor="end">FIRST PRINCIPLES</text>
+    <text x="556" y="785" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.6">MINDSET</text>
+    <text x="820" y="785" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.4" text-anchor="end">ALWAYS CURIOUS</text>
   
     
     <line x1="52" y1="830" x2="848" y2="830" stroke="#1F1F25"/>
@@ -162,6 +261,9 @@
 
     
       <rect x="52" y="898" width="482" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <g clip-path="url(#clipLang)">
+        <rect x="52" y="898" width="140" height="1.5" fill="url(#edgeSweep)" class="sweep1"/>
+      </g>
       <text x="70" y="922" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">LANGUAGES</text>
       
       <rect x="70" y="936" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
@@ -182,6 +284,9 @@
     
     
       <rect x="550" y="898" width="298" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <g clip-path="url(#clipCore)">
+        <rect x="550" y="898" width="140" height="1.5" fill="url(#edgeSweep)" class="sweep2"/>
+      </g>
       <text x="568" y="922" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">CORE CONCEPTS</text>
       
       <rect x="568" y="936" width="125" height="68" rx="3" fill="#141418" stroke="#25252A"/>
@@ -207,6 +312,9 @@
     
     
       <rect x="52" y="1032" width="298" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <g clip-path="url(#clipTool)">
+        <rect x="52" y="1032" width="140" height="1.5" fill="url(#edgeSweep)" class="sweep3"/>
+      </g>
       <text x="70" y="1056" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">TOOLS</text>
       
       <rect x="70" y="1070" width="125" height="68" rx="3" fill="#141418" stroke="#25252A"/>
@@ -220,6 +328,9 @@
     
     
       <rect x="366" y="1032" width="482" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <g clip-path="url(#clipData)">
+        <rect x="366" y="1032" width="140" height="1.5" fill="url(#edgeSweep)" class="sweep4"/>
+      </g>
       <text x="384" y="1056" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">DATA</text>
       
       <rect x="384" y="1070" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
@@ -243,6 +354,7 @@
     
     <line x1="52" y1="1152" x2="848" y2="1152" stroke="#1F1F25"/>
     <text x="52" y="1196" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.2">CURRENTLY EXPLORING</text>
+    <circle cx="774" cy="1192.5" r="3" fill="none" stroke="#86B892" stroke-width="1" class="liveRipple"/>
     <circle cx="774" cy="1192.5" r="3" fill="#86B892" class="liveDot"/>
     <text x="848" y="1196" fill="#86B892" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.8" text-anchor="end">LEARNING</text>
 
@@ -271,14 +383,21 @@
 
     <g transform="translate(502 1224)">
       <text x="0" y="0" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.6">BEHIND THE SCENES</text>
+
+      <!-- Animated dashed request flow -->
       <line x1="66" y1="48" x2="106" y2="48" stroke="#86B892" stroke-width="1.2" class="flow"/>
       <line x1="196" y1="48" x2="236" y2="48" stroke="#86B892" stroke-width="1.2" class="flow"/>
       <line x1="306" y1="48" x2="318" y2="48" stroke="#36513C" stroke-width="1" stroke-dasharray="2 2"/>
-      <polyline points="271,72 271,86 33,86 33,72" fill="none" stroke="#2D2C32" stroke-width="1" stroke-dasharray="2 3"/>
-      <text x="152" y="97" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="1.3" text-anchor="middle">RESPONSE</text>
+
+      <!-- Animated return response flow -->
+      <polyline points="271,72 271,86 33,86 33,72" fill="none" stroke="#D99364" stroke-opacity="0.5" stroke-width="1.1" class="flowRev"/>
+      <text x="152" y="99" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="1.3" text-anchor="middle">RESPONSE</text>
+
+      <!-- Arrow heads -->
       <path d="M102 44.5l4 3.5-4 3.5" fill="none" stroke="#86B892" stroke-width="1.1"/>
       <path d="M232 44.5l4 3.5-4 3.5" fill="none" stroke="#86B892" stroke-width="1.1"/>
 
+      <!-- Boxes -->
       <rect x="0" y="24" width="66" height="48" rx="3" fill="#141418" stroke="#25252A"/>
       <text x="33" y="45" fill="#F2EFE9" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle">REQ</text>
       <text x="33" y="60" fill="#827E76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" text-anchor="middle">Client</text>
@@ -293,6 +412,10 @@
 
       <rect x="318" y="24" width="28" height="48" rx="3" fill="#111115" stroke="#1B1B20"/>
       <text x="332" y="48" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 332 48)" letter-spacing="1.4">API</text>
+
+      <!-- Live travelling packets -->
+      <circle cx="0" cy="0" r="2.8" fill="#86B892" class="packetFwd"/>
+      <circle cx="0" cy="0" r="2.4" fill="#D99364" class="packetRev"/>
     </g>
   
   
