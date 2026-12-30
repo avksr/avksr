@@ -1,19 +1,22 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="306" height="84" viewBox="0 0 306 84" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="306" height="92" viewBox="0 0 306 92" role="img" aria-labelledby="title desc">
   <title id="title">Email</title>
   <desc id="desc">Email: avika.srivastava.280@gmail.com</desc>
+  <defs></defs>
   
     
-      <rect x="0" y="0" width="306" height="84" fill="#16181C"/>
-      <line x1="0" y1="0.5" x2="306" y2="0.5" stroke="#2A2C32"/>
-      <line x1="0" y1="83.5" x2="306" y2="83.5" stroke="#2A2C32"/>
-      <line x1="305.5" y1="0.5" x2="305.5" y2="83.5" stroke="#24262B"/>
-    <g transform="translate(24 21) scale(0.7500)" fill="none" stroke="#F2EFE9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="2.5" y="4.5" width="19" height="15" rx="1.6"/>
+      <rect x="0" y="0" width="306" height="92" fill="#0C0C0E"/>
+      <line x1="0" y1="0.5" x2="306" y2="0.5" stroke="#25252A"/>
+      <line x1="0" y1="91.5" x2="306" y2="91.5" stroke="#25252A"/>
+      <line x1="305.5" y1="16" x2="305.5" y2="76" stroke="#1F1F25"/>
+    <line x1="22" y1="0.5" x2="54" y2="0.5" stroke="#D99364" stroke-width="1.5"/>
+    <g transform="translate(22 19) scale(0.9167)" fill="none" stroke="#D99364" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="2.5" y="4.5" width="19" height="15" rx="2.2"/>
     <path d="m3.5 6 8.5 6.8L20.5 6"/>
   </g>
-    <text x="52" y="36" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17" font-style="italic">Email</text>
-    <text x="284" y="36" fill="#82A8DE" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="13" text-anchor="end">↗</text>
-    <text x="24" y="61" fill="#82817B" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="10.2">avika.srivastava.280@gmail.com</text>
+    <text x="58" y="37" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="16.5" font-style="italic">Email</text>
+    <text x="284" y="37" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="13.5" text-anchor="end">↗</text>
+    <text x="22" y="61" fill="#ABA69D" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="0.2">avika.srivastava.280@gmail.com</text>
+    <text x="22" y="77" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.3">WRITE TO ME</text>
   
 </svg>

@@ -1,175 +1,299 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1068" viewBox="0 0 900 1068" role="img" aria-labelledby="title desc">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="1372" viewBox="0 0 900 1372" role="img" aria-labelledby="title desc">
   <title id="title">Avika Srivastava</title>
-  <desc id="desc">Hey, I'm Avika. Computer Science undergraduate exploring software engineering, backend development, problem solving, and building technical foundations. Beyond the code: Curious by nature, always experimenting, and interested in understanding the why behind the how.</desc>
+  <desc id="desc">Computer Science undergraduate tracing the why behind the how, one concept and one line of code at a time.</desc>
+  <defs>
+    <radialGradient id="heroGlow" cx="76%" cy="14%" r="30%">
+      <stop offset="0%" stop-color="#D99364" stop-opacity="0.11"/>
+      <stop offset="55%" stop-color="#D99364" stop-opacity="0.02"/>
+      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
+    </radialGradient>
+    <radialGradient id="sageGlow" cx="16%" cy="84%" r="22%">
+      <stop offset="0%" stop-color="#86B892" stop-opacity="0.08"/>
+      <stop offset="100%" stop-color="#0C0C0E" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r="0.8" fill="#232328"/>
+    </pattern>
+    <linearGradient id="accentRule" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#D99364" stop-opacity="0.9"/>
+      <stop offset="100%" stop-color="#D99364" stop-opacity="0"/>
+    </linearGradient>
+    <linearGradient id="cardSheen" x1="0%" y1="0%" x2="100%" y2="100%">
+      <stop offset="0%" stop-color="#15151A"/>
+      <stop offset="100%" stop-color="#0F0F12"/>
+    </linearGradient>
+    <style>
+      @keyframes slowSpin { from { transform: rotate(0deg); } to { transform: rotate(360deg); } }
+      @keyframes breathe { 0%, 100% { opacity: 0.45; } 50% { opacity: 1; } }
+      @keyframes flowDash { to { stroke-dashoffset: -16; } }
+      .orbit { transform-origin: 696px 178px; animation: slowSpin 72s linear infinite; }
+      .pulse { animation: breathe 4.2s ease-in-out infinite; }
+      .flow { stroke-dasharray: 4 4; animation: flowDash 2.2s linear infinite; }
+      .liveDot { animation: breathe 2.8s ease-in-out infinite; }
+      @media (prefers-reduced-motion: reduce) {
+        .orbit, .pulse, .flow, .liveDot { animation: none; }
+      }
+    </style>
+  </defs>
   
-    <rect x="0.5" y="0.5" width="899" height="1067" rx="3" fill="#101113" stroke="#2A2C32"/>
-    
-    <!-- Quiet top bar -->
-    <text x="48" y="38" fill="#82817B" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="11.5" letter-spacing="0.6">Avika Srivastava</text>
-    <text x="852" y="38" fill="#82817B" font-family="ui-monospace, 'SF Mono', Consolas, 'Liberation Mono', monospace" font-size="11" text-anchor="end">@avksr</text>
-    <line x1="48" y1="54" x2="852" y2="54" stroke="#24262B"/>
+    <rect x="0.5" y="0.5" width="899" height="1371" rx="6" fill="#0C0C0E" stroke="#25252A"/>
+    <rect x="1" y="1" width="898" height="1370" rx="6" fill="url(#heroGlow)"/>
+    <rect x="1" y="1" width="898" height="1370" rx="6" fill="url(#sageGlow)"/>
 
-    <!-- Monumental editorial serif name + offset subtitle block -->
-    <text x="44" y="182" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="126" font-weight="400" letter-spacing="-4">Avika<tspan fill="#82A8DE">.</tspan></text>
-
-    <!-- Asymmetric editorial intro tagline tucked cleanly beside the name -->
-    <line x1="436" y1="84" x2="436" y2="196" stroke="#24262B"/>
-    <text x="462" y="108" fill="#82817B" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="15.5" font-style="italic">Hey, welcome.</text>
-    <text x="462" y="139" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500">Computer Science</text>
-    <text x="462" y="160" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="15.5" font-weight="500">undergraduate.</text>
-    <text x="462" y="188" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="12.5">Exploring software from the inside out.</text>
+    <path d="M18 22h8M22 18v8" stroke="#3E3C38" stroke-width="1" stroke-linecap="square"/>
+    <path d="M874 22h8M878 18v8" stroke="#3E3C38" stroke-width="1" stroke-linecap="square"/>
+    <path d="M18 1350h8M22 1346v8" stroke="#3E3C38" stroke-width="1" stroke-linecap="square"/>
+    <path d="M874 1350h8M878 1346v8" stroke="#3E3C38" stroke-width="1" stroke-linecap="square"/>
 
     
-    <g transform="translate(708 66)" fill="none" stroke-linejoin="round">
-      <!-- Bottom plane -->
-      <polygon points="72,118 140,86 68,54 0,86" fill="#14161A" stroke="#2D3038" stroke-width="1.1"/>
-      <!-- Middle plane -->
-      <polygon points="72,94 140,62 68,30 0,62" fill="#16191F" stroke="#444A57" stroke-width="1.1"/>
-      <!-- Top crisp plane with muted blue edge -->
-      <polygon points="72,70 140,38 68,6 0,38" fill="#191D24" stroke="#82A8DE" stroke-width="1.25"/>
-      <!-- Subtle vertical alignment ticks connecting layers -->
-      <line x1="68" y1="70" x2="68" y2="118" stroke="#363B46" stroke-width="0.9" stroke-dasharray="2 3"/>
-      <line x1="0" y1="38" x2="0" y2="86" stroke="#2C3039" stroke-width="0.9"/>
-      <line x1="140" y1="38" x2="140" y2="86" stroke="#2C3039" stroke-width="0.9"/>
-      <!-- Quiet focal node on top surface -->
-      <circle cx="70" cy="38" r="3" fill="#ECE8DF"/>
-      <circle cx="70" cy="38" r="7" stroke="#82A8DE" stroke-opacity="0.5" stroke-width="1"/>
+    <text x="52" y="48" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2.2">AVIKA SRIVASTAVA</text>
+    <text x="848" y="48" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2.2" text-anchor="end">@AVKSR</text>
+    <line x1="52" y1="64" x2="848" y2="64" stroke="#1F1F25"/>
+
+    
+    <g opacity="0.92">
+      <rect x="520" y="64" width="332" height="228" fill="url(#dotGrid)" opacity="0.5"/>
+      <line x1="560" y1="178" x2="836" y2="178" stroke="#222227" stroke-width="1"/>
+      <line x1="696" y1="76" x2="696" y2="282" stroke="#222227" stroke-width="1"/>
+      <circle cx="696" cy="178" r="94" fill="none" stroke="#26262C" stroke-width="1"/>
+      <circle cx="696" cy="178" r="64" fill="none" stroke="#232328" stroke-width="1" stroke-dasharray="2 6"/>
+      <circle cx="696" cy="178" r="35" fill="none" stroke="#2E2D32" stroke-width="1"/>
+      <path d="M 629.5 111.5 A 94 94 0 0 1 790 178" fill="none" stroke="#D99364" stroke-width="1.4" stroke-opacity="0.72"/>
+      <ellipse cx="696" cy="178" rx="106" ry="37" transform="rotate(-24 696 178)" fill="none" stroke="#333238" stroke-width="1"/>
+      <g class="orbit">
+        <circle cx="760" cy="178" r="3" fill="#F2EFE9"/>
+        <circle cx="602" cy="178" r="2" fill="#D99364" opacity="0.85"/>
+      </g>
+      <circle cx="696" cy="178" r="5.5" fill="#121216" stroke="#D99364" stroke-width="1.5"/>
+      <circle cx="696" cy="178" r="1.8" fill="#D99364" class="pulse"/>
+      <line x1="742" y1="132" x2="782" y2="92" stroke="#313036" stroke-width="1"/>
+      <circle cx="782" cy="92" r="2.2" fill="#141418" stroke="#7E7A72" stroke-width="1"/>
+      <text x="789" y="95" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.4">WHY</text>
+      <text x="578" y="270" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.4">HOW</text>
+      <line x1="604" y1="264" x2="650" y2="224" stroke="#2A2A2F" stroke-width="1"/>
     </g>
   
 
-    <!-- Bold double-weight bottom masthead rule (classic magazine detail) -->
-    <line x1="48" y1="226" x2="852" y2="226" stroke="#F2EFE9" stroke-opacity="0.22" stroke-width="1"/>
-    <line x1="48" y1="230" x2="852" y2="230" stroke="#24262B" stroke-width="1"/>
+    <text x="52" y="146" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="18" font-weight="300" letter-spacing="0.4">Hey, I’m</text>
+    <text x="49" y="226" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="88" font-style="italic" font-weight="400" letter-spacing="-2.5">Avika<tspan fill="#D99364" font-style="normal">.</tspan></text>
+    <line x1="52" y1="250" x2="296" y2="250" stroke="url(#accentRule)" stroke-width="1.2"/>
+    <text x="52" y="277" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" letter-spacing="0.2">Tracing the why behind the how,</text>
+    <text x="52" y="298" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="11.5" letter-spacing="0.4">one concept and one line of code at a time.</text>
   
     
-    <!-- Left column: large editorial serif lead introduction (54%) -->
-    <text x="48" y="274" fill="#82A8DE" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4">Introduction</text>
+    <line x1="52" y1="336" x2="848" y2="336" stroke="#1F1F25"/>
+    <text x="52" y="388" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.2">INTRODUCTION</text>
+    <text x="52" y="418" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.4">COMPUTER SCIENCE</text>
+    <text x="52" y="435" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.4">UNDERGRADUATE</text>
 
-    <text x="48" y="314" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="22.5" font-weight="400">Exploring the world of software</text>
-    <text x="48" y="344" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="22.5" font-weight="400">engineering, one concept and</text>
-    <text x="48" y="374" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="22.5" font-weight="400">one line of code at a time.</text>
+    <line x1="228" y1="370" x2="228" y2="472" stroke="#1F1F25"/>
 
-    <line x1="48" y1="398" x2="108" y2="398" stroke="#82A8DE" stroke-width="1.5"/>
-
-    <text x="48" y="427" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.8">Interested in understanding how software works behind the</text>
-    <text x="48" y="449" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.8">scenes, building practical solutions, and turning ideas into</text>
-    <text x="48" y="471" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.8">working applications.</text>
-
-    <!-- Right column: offset flat tonal About block (zero rounded glow, sharp magazine inset) -->
-    <rect x="498" y="254" width="354" height="232" fill="#16181C"/>
-    <line x1="498" y1="254" x2="852" y2="254" stroke="#82A8DE" stroke-width="1.5"/>
-
-    <text x="528" y="290" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17" font-style="italic">About me</text>
-
-    <rect x="528" y="319" width="4" height="4" fill="#82A8DE"/>
-    <text x="544" y="325" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.2">Interested in software development</text>
-    <text x="544" y="344" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.2">and backend engineering.</text>
-
-    <rect x="528" y="372" width="4" height="4" fill="#82A8DE"/>
-    <text x="544" y="378" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.2">Enjoy solving problems and</text>
-    <text x="544" y="397" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.2">understanding the logic behind them.</text>
-
-    <rect x="528" y="425" width="4" height="4" fill="#82A8DE"/>
-    <text x="544" y="431" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.2">Constantly learning, experimenting and</text>
-    <text x="544" y="450" fill="#BEB9B0" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="13.2">building my technical foundation.</text>
+    <text x="268" y="390" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19.5" font-weight="400">Computer Science undergraduate exploring the world of</text>
+    <text x="268" y="416" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19.5" font-weight="400">software engineering, <tspan font-style="italic" fill="#D99364">one concept and one line of code</tspan> at a time.</text>
+    <text x="268" y="450" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Interested in understanding how software works behind the scenes, building</text>
+    <text x="268" y="471" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5">practical solutions, and turning ideas into working applications.</text>
   
     
-    <rect x="1" y="516" width="898" height="134" fill="#ECE8DF"/>
-    <text x="48" y="556" fill="#5C5B56" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="600" letter-spacing="0.5">Beyond the code</text>
-    <line x1="48" y1="569" x2="148" y2="569" stroke="#121316" stroke-width="1" stroke-opacity="0.35"/>
+    <line x1="52" y1="506" x2="848" y2="506" stroke="#1F1F25"/>
+    <text x="52" y="550" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.2">ABOUT</text>
+    <text x="848" y="550" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.8" text-anchor="end">PERSPECTIVE &amp; CRAFT</text>
 
-    <text x="234" y="566" fill="#121316" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="25" font-style="italic" font-weight="400">Curious by nature, always experimenting,</text>
-    <text x="234" y="599" fill="#121316" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="25" font-style="italic" font-weight="400">and interested in understanding</text>
-    <text x="234" y="630" fill="#121316" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="25" font-weight="400">the why behind the how.</text>
-
-    <!-- Quiet decorative ink asterisk / print fleuron on the far right -->
-    <g transform="translate(822 583)" stroke="#121316" stroke-opacity="0.22" stroke-width="1.2">
-      <line x1="-18" y1="0" x2="18" y2="0"/>
-      <line x1="0" y1="-18" x2="0" y2="18"/>
-      <line x1="-12" y1="-12" x2="12" y2="12"/>
-      <line x1="12" y1="-12" x2="-12" y2="12"/>
-      <circle cx="0" cy="0" r="4.5" fill="#ECE8DF" stroke="#121316" stroke-opacity="0.3"/>
+    
+    <g>
+      <g transform="translate(54 588)" fill="none" stroke="#D99364" stroke-width="1.4">
+        <rect x="0" y="0" width="16" height="5.5" rx="1"/>
+        <rect x="0" y="8.5" width="16" height="5.5" rx="1" stroke="#ABA69D"/>
+      </g>
+      <text x="90" y="598" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.1">Software &amp; Backend</text>
+      <text x="90" y="618" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">Interested in software development</text>
+      <text x="90" y="635" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">and backend engineering.</text>
+      <line x1="52" y1="650" x2="492" y2="650" stroke="#1B1B20"/>
     </g>
   
-    
-    <!-- Section lead row -->
-    <text x="48" y="690" fill="#82A8DE" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4">Technologies</text>
-    <line x1="48" y1="706" x2="852" y2="706" stroke="#24262B"/>
+    <g>
+      <g transform="translate(54 666)" fill="none" stroke="#D99364" stroke-width="1.4">
+        <circle cx="4.5" cy="4.5" r="3.2"/>
+        <rect x="9.5" y="8.5" width="6.5" height="6.5" rx="1" stroke="#ABA69D"/>
+        <line x1="7" y1="6.8" x2="9.8" y2="9.5" stroke="#827E76"/>
+      </g>
+      <text x="90" y="676" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.1">Logic &amp; Problem Solving</text>
+      <text x="90" y="696" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">Enjoy solving problems and</text>
+      <text x="90" y="713" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">understanding the logic behind them.</text>
+      <line x1="52" y1="728" x2="492" y2="728" stroke="#1B1B20"/>
+    </g>
+  
+    <g>
+      <g transform="translate(54 744)" fill="none" stroke="#ABA69D" stroke-width="1.4">
+        <line x1="0" y1="13" x2="16" y2="13"/>
+        <line x1="2.5" y1="8" x2="13.5" y2="8"/>
+        <line x1="5" y1="3" x2="11" y2="3" stroke="#D99364"/>
+      </g>
+      <text x="90" y="754" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="14.5" font-weight="600" letter-spacing="0.1">Building Foundations</text>
+      <text x="90" y="774" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">Constantly learning, experimenting</text>
+      <text x="90" y="791" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.6">and building my technical foundation.</text>
+      
+    </g>
+  
 
-    <!-- Top asymmetric row: Languages (516px) | Core concepts (288px) -->
-    <text x="48" y="740" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19" font-style="italic">Languages</text>
-    <g transform="translate(48 759)"><g transform="translate(0.00 0.00) scale(0.17188)"><path d="M47.617 98.12c-19.192 5.362 11.677 16.439 36.115 5.969-4.003-1.556-6.874-3.351-6.874-3.351-10.897 2.06-15.952 2.222-25.844 1.092-8.164-.935-3.397-3.71-3.397-3.71zm33.189-10.46c-14.444 2.779-22.787 2.69-33.354 1.6-8.171-.845-2.822-4.805-2.822-4.805-21.137 7.016 11.767 14.977 41.309 6.336-3.14-1.106-5.133-3.131-5.133-3.131zm11.319-60.575c.001 0-42.731 10.669-22.323 34.187 6.024 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.793 15.634-29.58zm9.998 81.144s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.095.171-4.45-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.952-3.487-32.013 6.85-13.742 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM85 77.896c2.395-1.634 5.703-3.053 5.703-3.053s-9.424 1.685-18.813 2.474c-11.494.964-23.823 1.154-30.012.326-14.652-1.959 8.033-7.348 8.033-7.348s-8.812-.596-19.644 4.644C17.455 81.134 61.958 83.958 85 77.896zm5.609 15.145c-.108.29-.468.616-.468.616 31.273-8.221 19.775-28.979 4.822-23.725-1.312.464-2 1.543-2 1.543s.829-.334 2.678-.72c7.559-1.575 18.389 10.119-5.032 22.286zM64.181 70.069c-4.614-10.429-20.26-19.553.007-35.559C89.459 14.563 76.492 1.587 76.492 1.587c5.23 20.608-18.451 26.833-26.999 39.667-5.821 8.745 2.857 18.142 14.688 28.815zm27.274 51.748c-19.187 3.612-42.854 3.191-56.887.874 0 0 2.874 2.38 17.646 3.331 22.476 1.437 57-.8 57.816-11.436.001 0-1.57 4.032-18.575 7.231z" fill="#DF8B5B"/></g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">Java</text></g>
-    <g transform="translate(188 759)"><g transform="translate(0.00 0.00) scale(0.91667)"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#7FA3C9"/></g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">C++</text></g>
-    <g transform="translate(328 759)"><g transform="translate(0.00 0.00) scale(0.91667)">
+    <rect x="528" y="582" width="320" height="214" rx="3" fill="url(#cardSheen)" stroke="#25252A"/>
+    <path d="M524 582h8M528 578v8" stroke="#4C4A45" stroke-width="1" stroke-linecap="square"/>
+    <path d="M844 582h8M848 578v8" stroke="#4C4A45" stroke-width="1" stroke-linecap="square"/>
+    <path d="M524 796h8M528 792v8" stroke="#4C4A45" stroke-width="1" stroke-linecap="square"/>
+    <path d="M844 796h8M848 792v8" stroke="#4C4A45" stroke-width="1" stroke-linecap="square"/>
+
+    <text x="556" y="614" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="2.2">BEYOND THE CODE</text>
+    <line x1="556" y1="626" x2="600" y2="626" stroke="#D99364" stroke-width="1"/>
+    <text x="818" y="638" fill="#1E1E24" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="68" font-style="italic" text-anchor="end">?</text>
+
+    <text x="556" y="666" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">Curious by nature,</text>
+    <text x="556" y="693" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">always experimenting, and</text>
+    <text x="556" y="720" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">interested in understanding</text>
+    <text x="556" y="747" fill="#D99364" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">the why behind the how.</text>
+
+    <line x1="556" y1="770" x2="820" y2="770" stroke="#1B1B20"/>
+    <text x="556" y="785" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.6">APPROACH</text>
+    <text x="820" y="785" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" letter-spacing="1.4" text-anchor="end">FIRST PRINCIPLES</text>
+  
+    
+    <line x1="52" y1="830" x2="848" y2="830" stroke="#1F1F25"/>
+    <text x="52" y="874" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.2">TECHNOLOGIES</text>
+    <text x="848" y="874" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.8" text-anchor="end">WHAT I WORK WITH</text>
+
+    
+      <rect x="52" y="898" width="482" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <text x="70" y="922" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">LANGUAGES</text>
+      
+      <rect x="70" y="936" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(127.33 949.00) scale(0.20313)"><path d="M47.617 98.12c-19.192 5.362 11.677 16.439 36.115 5.969-4.003-1.556-6.874-3.351-6.874-3.351-10.897 2.06-15.952 2.222-25.844 1.092-8.164-.935-3.397-3.71-3.397-3.71zm33.189-10.46c-14.444 2.779-22.787 2.69-33.354 1.6-8.171-.845-2.822-4.805-2.822-4.805-21.137 7.016 11.767 14.977 41.309 6.336-3.14-1.106-5.133-3.131-5.133-3.131zm11.319-60.575c.001 0-42.731 10.669-22.323 34.187 6.024 6.935-1.58 13.17-1.58 13.17s15.289-7.891 8.269-17.777c-6.559-9.215-11.587-13.793 15.634-29.58zm9.998 81.144s3.529 2.91-3.888 5.159c-14.102 4.272-58.706 5.56-71.095.171-4.45-1.938 3.899-4.625 6.526-5.192 2.739-.593 4.303-.485 4.303-.485-4.952-3.487-32.013 6.85-13.742 9.815 49.821 8.076 90.817-3.637 77.896-9.468zM85 77.896c2.395-1.634 5.703-3.053 5.703-3.053s-9.424 1.685-18.813 2.474c-11.494.964-23.823 1.154-30.012.326-14.652-1.959 8.033-7.348 8.033-7.348s-8.812-.596-19.644 4.644C17.455 81.134 61.958 83.958 85 77.896zm5.609 15.145c-.108.29-.468.616-.468.616 31.273-8.221 19.775-28.979 4.822-23.725-1.312.464-2 1.543-2 1.543s.829-.334 2.678-.72c7.559-1.575 18.389 10.119-5.032 22.286zM64.181 70.069c-4.614-10.429-20.26-19.553.007-35.559C89.459 14.563 76.492 1.587 76.492 1.587c5.23 20.608-18.451 26.833-26.999 39.667-5.821 8.745 2.857 18.142 14.688 28.815zm27.274 51.748c-19.187 3.612-42.854 3.191-56.887.874 0 0 2.874 2.38 17.646 3.331 22.476 1.437 57-.8 57.816-11.436.001 0-1.57 4.032-18.575 7.231z" fill="#DF8B5B"/></g>
+      <text x="140.33333333333331" y="989" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">Java</text>
+    
+      <rect x="222.66666666666666" y="936" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(280.00 949.00) scale(1.08333)"><path d="M22.394 6c-.167-.29-.398-.543-.652-.69L12.926.22c-.509-.294-1.34-.294-1.848 0L2.26 5.31c-.508.293-.923 1.013-.923 1.6v10.18c0 .294.104.62.271.91.167.29.398.543.652.69l8.816 5.09c.508.293 1.34.293 1.848 0l8.816-5.09c.254-.147.485-.4.652-.69.167-.29.27-.616.27-.91V6.91c.003-.294-.1-.62-.268-.91zM12 19.11c-3.92 0-7.109-3.19-7.109-7.11 0-3.92 3.19-7.11 7.11-7.11a7.133 7.133 0 016.156 3.553l-3.076 1.78a3.567 3.567 0 00-3.08-1.78A3.56 3.56 0 008.444 12 3.56 3.56 0 0012 15.555a3.57 3.57 0 003.08-1.778l3.078 1.78A7.135 7.135 0 0112 19.11zm7.11-6.715h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79zm2.962 0h-.79v.79h-.79v-.79h-.79v-.79h.79v-.79h.79v.79h.79z" fill="#7FA3C9"/></g>
+      <text x="293" y="989" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">C++</text>
+    
+      <rect x="375.3333333333333" y="936" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(432.67 949.00) scale(1.08333)">
     <path d="M11.858 0c-.978.005-1.913.088-2.736.234C6.7.662 6.26 1.558 6.26 3.21v2.182h5.725v.727H4.111c-1.664 0-3.121 1-3.577 2.903-.526 2.181-.549 3.542 0 5.82.407 1.694 1.379 2.902 3.043 2.902h1.969v-2.616c0-1.89 1.635-3.557 3.576-3.557h5.72c1.591 0 2.862-1.31 2.862-2.91v-5.45c0-1.553-1.309-2.718-2.863-2.977A18 18 0 0 0 11.858 0M8.762 1.755c.591 0 1.074.491 1.074 1.095 0 .601-.483 1.087-1.074 1.087A1.08 1.08 0 0 1 7.688 2.85c0-.604.48-1.095 1.074-1.095" fill="#7FA6C9"/>
-    <path d="M21.514 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#DCC070"/>
-  </g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">Python</text></g>
-
-    <line x1="498" y1="722" x2="498" y2="794" stroke="#24262B"/>
-
-    <text x="528" y="740" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19" font-style="italic">Core concepts</text>
-    <g transform="translate(528 759)"><g transform="translate(0 0) scale(0.9167)" fill="none" stroke="#F2EFE9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="3" y="3" width="8.5" height="8.5" rx="1.2"/>
-    <rect x="12.5" y="12.5" width="8.5" height="8.5" rx="1.2"/>
-    <path d="M11.5 7.25h4.25a1 1 0 0 1 1 1V12.5" stroke="#82A8DE"/>
-  </g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">OOP</text></g>
-    <g transform="translate(680 759)"><g transform="translate(0 0) scale(0.9167)" fill="none" stroke="#F2EFE9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M21.514 4.364v2.543c0 1.971-1.671 3.63-3.577 3.63H9.122c-1.566 0-2.862 1.34-2.862 2.91v5.452c0 1.551 1.349 2.464 2.862 2.91 1.813.532 3.55.628 5.72 0 1.44-.418 2.862-1.258 2.862-2.91V18.47h-5.719v-.727h8.582c1.664 0 2.284-1.16 2.862-2.903.598-1.793.573-3.518 0-5.819-.41-1.656-1.196-2.903-2.862-2.903zm-3.216 13.807a1.08 1.08 0 0 1 1.074 1.088c0 .604-.48 1.094-1.074 1.094-.592 0-1.075-.49-1.075-1.094 0-.601.483-1.088 1.075-1.088" fill="#DFC06B"/>
+  </g>
+      <text x="445.66666666666663" y="989" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">Python</text>
+    
+    
+    
+      <rect x="550" y="898" width="298" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <text x="568" y="922" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">CORE CONCEPTS</text>
+      
+      <rect x="568" y="936" width="125" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(617.5 949) scale(1.0833)" fill="none" stroke="#D8D3C9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="3" width="8.5" height="8.5" rx="1.8"/>
+    <rect x="12.5" y="12.5" width="8.5" height="8.5" rx="1.8"/>
+    <path d="M11.5 7.25h4.25a1 1 0 0 1 1 1V12.5" stroke="#D99364"/>
+    <circle cx="16.75" cy="8.25" r="1.4" fill="#D99364" stroke="none"/>
+  </g>
+      <text x="630.5" y="989" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">OOP</text>
+    
+      <rect x="705" y="936" width="125" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(754.5 949) scale(1.0833)" fill="none" stroke="#D8D3C9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
     <line x1="12" y1="6.8" x2="6.6" y2="14.2"/>
     <line x1="12" y1="6.8" x2="17.4" y2="14.2"/>
-    <line x1="6.6" y1="14.2" x2="17.4" y2="14.2" stroke-dasharray="2 2.4" stroke="#82817B"/>
-    <circle cx="12" cy="5.2" r="2.3" fill="#101113" stroke="#82A8DE"/>
-    <circle cx="5.8" cy="16.5" r="2.3" fill="#101113"/>
-    <circle cx="18.2" cy="16.5" r="2.3" fill="#101113"/>
-  </g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">DSA</text></g>
-
-    <!-- Middle hairline -->
-    <line x1="48" y1="812" x2="852" y2="812" stroke="#24262B"/>
-
-    <!-- Bottom asymmetric row (reversed rhythm!): Tools (288px) | Data (516px) -->
-    <text x="48" y="846" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19" font-style="italic">Tools</text>
-    <g transform="translate(48 865)"><g transform="translate(0.00 0.00) scale(0.91667)"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#DB8165"/></g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">Git</text></g>
-    <g transform="translate(188 865)"><g transform="translate(0.00 0.00) scale(0.91667)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F2EFE9"/></g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">GitHub</text></g>
-
-    <line x1="356" y1="828" x2="356" y2="900" stroke="#24262B"/>
-
-    <text x="392" y="846" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19" font-style="italic">Data</text>
-    <g transform="translate(392 865)"><g transform="translate(0 0) scale(0.9167)" fill="none" stroke="#85B3BA" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+    <line x1="6.6" y1="14.2" x2="17.4" y2="14.2" stroke-dasharray="2 2.4" stroke="#827E76"/>
+    <circle cx="12" cy="5.2" r="2.4" fill="#141418" stroke="#D99364"/>
+    <circle cx="5.8" cy="16.5" r="2.4" fill="#141418"/>
+    <circle cx="18.2" cy="16.5" r="2.4" fill="#141418"/>
+  </g>
+      <text x="767.5" y="989" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">DSA</text>
+    
+    
+    
+      <rect x="52" y="1032" width="298" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <text x="70" y="1056" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">TOOLS</text>
+      
+      <rect x="70" y="1070" width="125" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(119.50 1083.00) scale(1.08333)"><path d="M13.09 23.549a1.54 1.54 0 0 1-2.18 0L.451 13.089a1.54 1.54 0 0 1 0-2.179l7.191-7.19 2.733 2.733a1.85 1.85 0 0 0 .964 2.326v6.66a1.849 1.849 0 1 0 1.54 0V8.957l2.508 2.508a1.85 1.85 0 1 0 1.09-1.09l-2.634-2.634a1.85 1.85 0 0 0-2.378-2.377L8.73 2.63 10.91.451a1.54 1.54 0 0 1 2.179 0l10.459 10.46a1.54 1.54 0 0 1 0 2.179z" fill="#DB8165"/></g>
+      <text x="132.5" y="1123" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">Git</text>
+    
+      <rect x="207" y="1070" width="125" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(256.50 1083.00) scale(1.08333)"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12" fill="#F2EFE9"/></g>
+      <text x="269.5" y="1123" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">GitHub</text>
+    
+    
+    
+      <rect x="366" y="1032" width="482" height="118" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <text x="384" y="1056" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8">DATA</text>
+      
+      <rect x="384" y="1070" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(441.3333333333333 1083) scale(1.0833)" fill="none" stroke="#83B2B8" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
     <ellipse cx="12" cy="5.5" rx="7.5" ry="2.8"/>
     <path d="M4.5 5.5v13c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8v-13"/>
     <path d="M4.5 12c0 1.55 3.36 2.8 7.5 2.8s7.5-1.25 7.5-2.8"/>
-  </g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">SQL</text></g>
-    <g transform="translate(532 865)"><g transform="translate(0.00 0.00) scale(0.91667)"><path d="M10.315 4.876L6.3048 2.8517l-4.401 2.1965 4.1186 2.0683zm1.8381.9277l4.2045 2.1223-4.3622 2.1906-4.125-2.0718zm5.6153-2.9213l4.3193 2.1658-3.863 1.9402-4.2131-2.1252zm-1.859-.9329L12.021 0 8.1742 1.9193l4.0068 2.0208zm-3.0401 16.7443V24l4.7107-2.3507-.0053-5.3085zm4.7037-4.2057l-.0052-5.2528-4.6985 2.3356v5.2546zm5.6553-.9845v5.327l-4.0178 2.0052-.0029-5.3028zm0-1.8626V6.4214l-4.0253 2.001.0034 5.2633zM11.2062 11.571L8.0333 9.9756v6.895s-3.8804-8.2564-4.2399-8.998c-.0463-.0957-.2371-.2007-.2858-.2262C2.8118 7.2812.773 6.2485.773 6.2485V18.43l2.8204 1.5076v-6.3674s3.8392 7.3775 3.878 7.458c.0389.0807.4245.8582.8362 1.1314.5485.363 2.8992 1.7766 2.8992 1.7766z" fill="#7BA8CC"/></g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">NumPy</text></g>
-    <g transform="translate(688 865)"><g transform="translate(0.00 0.00) scale(0.91667)"><path d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z" fill="#B3A6D4"/></g><text x="32" y="16.5" fill="#F2EFE9" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="14.5" font-weight="400">Pandas</text></g>
+  </g>
+      <text x="454.3333333333333" y="1123" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">SQL</text>
+    
+      <rect x="536.6666666666666" y="1070" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(594.00 1083.00) scale(1.08333)"><path d="M10.315 4.876L6.3048 2.8517l-4.401 2.1965 4.1186 2.0683zm1.8381.9277l4.2045 2.1223-4.3622 2.1906-4.125-2.0718zm5.6153-2.9213l4.3193 2.1658-3.863 1.9402-4.2131-2.1252zm-1.859-.9329L12.021 0 8.1742 1.9193l4.0068 2.0208zm-3.0401 16.7443V24l4.7107-2.3507-.0053-5.3085zm4.7037-4.2057l-.0052-5.2528-4.6985 2.3356v5.2546zm5.6553-.9845v5.327l-4.0178 2.0052-.0029-5.3028zm0-1.8626V6.4214l-4.0253 2.001.0034 5.2633zM11.2062 11.571L8.0333 9.9756v6.895s-3.8804-8.2564-4.2399-8.998c-.0463-.0957-.2371-.2007-.2858-.2262C2.8118 7.2812.773 6.2485.773 6.2485V18.43l2.8204 1.5076v-6.3674s3.8392 7.3775 3.878 7.458c.0389.0807.4245.8582.8362 1.1314.5485.363 2.8992 1.7766 2.8992 1.7766z" fill="#7BA8CC"/></g>
+      <text x="607" y="1123" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">NumPy</text>
+    
+      <rect x="689.3333333333333" y="1070" width="140.66666666666666" height="68" rx="3" fill="#141418" stroke="#25252A"/>
+      <g transform="translate(746.67 1083.00) scale(1.08333)"><path d="M16.922 0h2.623v18.104h-2.623zm-4.126 12.94h2.623v2.57h-2.623zm0-7.037h2.623v5.446h-2.623zm0 11.197h2.623v5.446h-2.623zM4.456 5.896h2.622V24H4.455zm4.213 2.559h2.623v2.57H8.67zm0 4.151h2.623v5.447H8.67zm0-11.187h2.623v5.446H8.67Z" fill="#B3A6D4"/></g>
+      <text x="759.6666666666666" y="1123" fill="#F2EFE9" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="12.5" font-weight="500" text-anchor="middle" letter-spacing="0.2">Pandas</text>
+    
+    
   
     
-    <line x1="48" y1="924" x2="852" y2="924" stroke="#F2EFE9" stroke-opacity="0.22"/>
-    <text x="48" y="972" fill="#82A8DE" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4">Currently</text>
-    <text x="48" y="991" fill="#82A8DE" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="11.5" font-weight="500" letter-spacing="0.4">exploring</text>
+    <line x1="52" y1="1152" x2="848" y2="1152" stroke="#1F1F25"/>
+    <text x="52" y="1196" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="2.2">CURRENTLY EXPLORING</text>
+    <circle cx="774" cy="1192.5" r="3" fill="#86B892" class="liveDot"/>
+    <text x="848" y="1196" fill="#86B892" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.8" text-anchor="end">LEARNING</text>
 
-    <!-- Oversized confident editorial pairing aligned inside the 852px margin -->
-    <g transform="translate(234 964)">
-      <g transform="translate(0.00 4.00) scale(1.00000)"><path d="m23.693 10.7058-4.73-8.1844c-.4094-.7106-1.4166-1.2942-2.2402-1.2942H7.2725c-.819 0-1.8308.5836-2.2402 1.2942L.307 10.7058c-.4095.7106-.4095 1.873 0 2.5837l4.7252 8.189c.4094.7107 1.4166 1.2943 2.2402 1.2943h9.455c.819 0 1.826-.5836 2.2402-1.2942l4.7252-8.189c.4095-.7107.4095-1.8732 0-2.5838zM10.9763 5.7547c0-.5365.4377-.9742.9742-.9742s.9742.4377.9742.9742v5.8217c0 .5366-.4377.9742-.9742.9742s-.9742-.4376-.9742-.9742zm.9742 12.4294c-3.6427 0-6.6077-2.965-6.6077-6.6077.0047-2.0896.993-4.0521 2.6685-5.304a.8657.8657 0 0 1 1.2142.1788.8657.8657 0 0 1-.1788 1.2143c-2.1602 1.6048-2.612 4.6592-1.0072 6.8194 1.6049 2.1603 4.6593 2.612 6.8195 1.0072 1.2378-.9177 1.9673-2.372 1.9673-3.9157a4.8972 4.8972 0 0 0-1.9861-3.925c-.386-.2824-.466-.8284-.1836-1.2143.2824-.386.8283-.466 1.2143-.1835 1.6895 1.2471 2.6826 3.2238 2.6873 5.3228 0 3.6474-2.965 6.6077-6.6077 6.6077z" fill="#82B38D"/></g>
-      <text x="34" y="25" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="26" font-style="italic">Spring Boot</text>
-      <line x1="34" y1="35" x2="173" y2="35" stroke="#82B38D" stroke-width="1.2" stroke-opacity="0.72"/>
-    </g>
+    <rect x="52" y="1220" width="196" height="96" rx="3" fill="#121613" stroke="#2D3E31"/>
+    <g transform="translate(72.00 1240.00) scale(1.16667)"><path d="m23.693 10.7058-4.73-8.1844c-.4094-.7106-1.4166-1.2942-2.2402-1.2942H7.2725c-.819 0-1.8308.5836-2.2402 1.2942L.307 10.7058c-.4095.7106-.4095 1.873 0 2.5837l4.7252 8.189c.4094.7107 1.4166 1.2943 2.2402 1.2943h9.455c.819 0 1.826-.5836 2.2402-1.2942l4.7252-8.189c.4095-.7107.4095-1.8732 0-2.5838zM10.9763 5.7547c0-.5365.4377-.9742.9742-.9742s.9742.4377.9742.9742v5.8217c0 .5366-.4377.9742-.9742.9742s-.9742-.4376-.9742-.9742zm.9742 12.4294c-3.6427 0-6.6077-2.965-6.6077-6.6077.0047-2.0896.993-4.0521 2.6685-5.304a.8657.8657 0 0 1 1.2142.1788.8657.8657 0 0 1-.1788 1.2143c-2.1602 1.6048-2.612 4.6592-1.0072 6.8194 1.6049 2.1603 4.6593 2.612 6.8195 1.0072 1.2378-.9177 1.9673-2.372 1.9673-3.9157a4.8972 4.8972 0 0 0-1.9861-3.925c-.386-.2824-.466-.8284-.1836-1.2143.2824-.386.8283-.466 1.2143-.1835 1.6895 1.2471 2.6826 3.2238 2.6873 5.3228 0 3.6474-2.965 6.6077-6.6077 6.6077z" fill="#86B892"/></g>
+    <text x="112" y="1253" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">Spring Boot</text>
+    <text x="112" y="1271" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">JAVA ECOSYSTEM</text>
+    <line x1="72" y1="1288" x2="228" y2="1288" stroke="#222D25"/>
+    <text x="72" y="1304" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5">APIs, routing &amp; structure</text>
 
-    <text x="430" y="989" fill="#82817B" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="24" font-style="italic">&amp;</text>
-
-    <g transform="translate(468 964)">
-      <g transform="translate(0 4) scale(1.0000)" fill="none" stroke="#F2EFE9" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round">
-    <rect x="3" y="4" width="18" height="6" rx="1.2"/>
-    <rect x="3" y="14" width="18" height="6" rx="1.2"/>
-    <circle cx="7" cy="7" r="1" fill="#82A8DE" stroke="none"/>
-    <circle cx="7" cy="17" r="1" fill="#82B38D" stroke="none"/>
-    <line x1="11" y1="7" x2="17" y2="7"/>
-    <line x1="11" y1="17" x2="17" y2="17"/>
+    <rect x="264" y="1220" width="202" height="96" rx="3" fill="#141418" stroke="#25252A"/>
+    <g transform="translate(284 1240) scale(1.1667)" fill="none" stroke="#F2EFE9" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
+    <rect x="3" y="4" width="18" height="6" rx="1.6"/>
+    <rect x="3" y="14" width="18" height="6" rx="1.6"/>
+    <circle cx="6.8" cy="7" r="1" fill="#86B892" stroke="none"/>
+    <circle cx="6.8" cy="17" r="1" fill="#D99364" stroke="none"/>
+    <line x1="10.5" y1="7" x2="17" y2="7"/>
+    <line x1="10.5" y1="17" x2="17" y2="17"/>
   </g>
-      <text x="34" y="25" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="26" font-style="italic">Backend Development</text>
-      <line x1="34" y1="35" x2="294" y2="35" stroke="#82A8DE" stroke-width="1.2" stroke-opacity="0.72"/>
-    </g>
+    <text x="324" y="1253" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="17.5" font-style="italic">Backend Dev</text>
+    <text x="324" y="1271" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="0.8">SYSTEMS &amp; FLOW</text>
+    <line x1="284" y1="1288" x2="446" y2="1288" stroke="#1B1B20"/>
+    <text x="284" y="1304" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="10.5">How things run underneath</text>
 
-    <text x="234" y="1028" fill="#82817B" font-family="'Helvetica Neue', 'Segoe UI', Arial, sans-serif" font-size="12.5">Building stronger intuition for how APIs, logic, and data fit together.</text>
+    <line x1="484" y1="1220" x2="484" y2="1316" stroke="#1F1F25"/>
+
+    <g transform="translate(502 1224)">
+      <text x="0" y="0" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9" letter-spacing="1.6">BEHIND THE SCENES</text>
+      <line x1="66" y1="48" x2="106" y2="48" stroke="#86B892" stroke-width="1.2" class="flow"/>
+      <line x1="196" y1="48" x2="236" y2="48" stroke="#86B892" stroke-width="1.2" class="flow"/>
+      <line x1="306" y1="48" x2="318" y2="48" stroke="#36513C" stroke-width="1" stroke-dasharray="2 2"/>
+      <polyline points="271,72 271,86 33,86 33,72" fill="none" stroke="#2D2C32" stroke-width="1" stroke-dasharray="2 3"/>
+      <text x="152" y="97" fill="#66625C" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8" letter-spacing="1.3" text-anchor="middle">RESPONSE</text>
+      <path d="M102 44.5l4 3.5-4 3.5" fill="none" stroke="#86B892" stroke-width="1.1"/>
+      <path d="M232 44.5l4 3.5-4 3.5" fill="none" stroke="#86B892" stroke-width="1.1"/>
+
+      <rect x="0" y="24" width="66" height="48" rx="3" fill="#141418" stroke="#25252A"/>
+      <text x="33" y="45" fill="#F2EFE9" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle">REQ</text>
+      <text x="33" y="60" fill="#827E76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" text-anchor="middle">Client</text>
+
+      <rect x="106" y="20" width="90" height="56" rx="3" fill="#131815" stroke="#36513C"/>
+      <text x="151" y="43" fill="#86B892" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle">SERVICE</text>
+      <text x="151" y="59" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" text-anchor="middle">Core Logic</text>
+
+      <rect x="236" y="24" width="70" height="48" rx="3" fill="#141418" stroke="#25252A"/>
+      <text x="271" y="45" fill="#F2EFE9" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" text-anchor="middle">DATA</text>
+      <text x="271" y="60" fill="#827E76" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="9" text-anchor="middle">Storage</text>
+
+      <rect x="318" y="24" width="28" height="48" rx="3" fill="#111115" stroke="#1B1B20"/>
+      <text x="332" y="48" fill="#827E76" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="8.5" text-anchor="middle" dominant-baseline="middle" transform="rotate(-90 332 48)" letter-spacing="1.4">API</text>
+    </g>
   
   
 </svg>
