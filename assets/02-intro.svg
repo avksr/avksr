@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="176" viewBox="0 0 900 176" role="img" aria-labelledby="title desc">
+  <title id="title">Introduction</title>
+  <desc id="desc">Computer Science undergraduate exploring the world of software engineering, one concept and one line of code at a time.</desc>
+  <defs></defs>
+  
+    <rect x="0.5" y="0.5" width="899" height="175" rx="4" fill="#0C0C0E" stroke="#25252A"/>
+
+    <!-- Left rail -->
+    <text x="48" y="54" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2">01</text>
+    <text x="72" y="54" fill="#7E7A72" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2">/ INTRO</text>
+    <line x1="48" y1="70" x2="178" y2="70" stroke="#25252A"/>
+    <text x="48" y="96" fill="#625E58" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.4">COMPUTER SCIENCE</text>
+    <text x="48" y="113" fill="#625E58" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="9.5" letter-spacing="1.4">UNDERGRADUATE</text>
+
+    <!-- Vertical hairline divider -->
+    <line x1="226" y1="30" x2="226" y2="146" stroke="#25252A"/>
+
+    <!-- Right editorial copy -->
+    <text x="266" y="60" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19.5" font-weight="400">Computer Science undergraduate exploring the world of</text>
+    <text x="266" y="86" fill="#F2EFE9" font-family="Georgia, 'Iowan Old Style', 'Palatino Linotype', 'Book Antiqua', serif" font-size="19.5" font-weight="400">software engineering, <tspan font-style="italic" fill="#D99364">one concept and one line of code</tspan> at a time.</text>
+
+    <text x="266" y="122" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5">Interested in understanding how software works behind the scenes, building</text>
+    <text x="266" y="143" fill="#ABA69D" font-family="'Segoe UI', 'Helvetica Neue', Arial, sans-serif" font-size="13.5">practical solutions, and turning ideas into working applications.</text>
+  
+</svg>

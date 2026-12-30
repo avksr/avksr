@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="62" viewBox="0 0 900 62" role="img" aria-labelledby="title desc">
+  <title id="title">Connect</title>
+  <desc id="desc">Social links for Avika Srivastava: LinkedIn, Email, and GitHub.</desc>
+  <defs></defs>
+  
+    <rect x="0.5" y="0.5" width="899" height="61" rx="4" fill="#0C0C0E" stroke="#25252A"/>
+    <text x="48" y="35" fill="#D99364" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2">05</text>
+    <text x="72" y="35" fill="#7E7A72" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10.5" letter-spacing="2">/ CONNECT</text>
+    <text x="852" y="35" fill="#625E58" font-family="ui-monospace, 'SF Mono', 'Cascadia Code', Consolas, 'Liberation Mono', monospace" font-size="10" letter-spacing="1.8" text-anchor="end">FIND ME HERE</text>
+  
+</svg>
